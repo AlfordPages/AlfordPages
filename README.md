@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Alford 👋
 
-<!--
-**AlfordPages/AlfordPages** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Web Developer Enthusiast  
+🎨 Graphic Designer  
+🎮 Gamer & Esports Enthusiast  
+📍 Sorong, Papua Barat Daya
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Tech Stack
+
+- HTML
+- CSS
+- JavaScript
+- Firebase
+- GitHub
+
+---
+
+## 📊 GitHub Stats
+
+(Widget Statistik)
+
+---
+
+## 📫 Connect With Me
+
+Instagram: @justman07
+GitHub: @AlfordPages
