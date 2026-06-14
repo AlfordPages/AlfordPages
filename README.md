@@ -1,5 +1,6 @@
-<img src="https://raw.githubusercontent.com/AlfordPages/AlfordPages/main/banner.png" width="100%">
-
+<p align="center">
+  <img src="https://raw.githubusercontent.com/AlfordPages/AlfordPages/main/banner.png" width="100%">
+</p>
 # Hi, I'm Alford 👋
 
 💻 Web Developer Enthusiast  
