@@ -1,3 +1,5 @@
+<img src="https://raw.githubusercontent.com/AlfordPages/AlfordPages/main/banner.png" width="100%">
+
 # Hi, I'm Alford 👋
 
 💻 Web Developer Enthusiast  
